@@ -26,10 +26,10 @@
     .card img { width:100%; height:360px; object-fit:cover; display:block; }
     .card figcaption { padding:18px 0; font-size:18px; }
     #creations { background:#dfe6d8; }
-    .creations-grid { display:grid; grid-template-columns:1.4fr 1fr; gap:24px; }
-    .creation { min-height:420px; padding:35px; display:flex; align-items:flex-end; color:white; background-size:cover; background-position:center; }
-    .creation:first-child { background-image:linear-gradient(transparent,rgba(20,40,32,.75)),url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85'); }
-    .creation:last-child { background-image:linear-gradient(transparent,rgba(20,40,32,.75)),url('https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=900&q=85'); }
+    .creations-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+    .creation { margin:0; }
+    .creation img { width:100%; height:360px; object-fit:cover; display:block; }
+    .creation figcaption { padding:16px 0; font-size:18px; }
     #equipe { background:var(--ink); color:var(--cream); }
     .team { display:grid; grid-template-columns:repeat(3,1fr); gap:35px; }
     .person img { width:100%; aspect-ratio:4/5; object-fit:cover; filter:saturate(.75); }
@@ -38,7 +38,7 @@
     #contact { text-align:center; }
     #contact p { max-width:620px; margin:0 auto 25px; font-size:20px; line-height:1.6; }
     footer { padding:30px 7%; display:flex; justify-content:space-between; border-top:1px solid rgba(23,51,42,.12); font-family:Arial,sans-serif; font-size:12px; }
-    @media (max-width:800px) { header { height:auto; min-height:80px; padding:18px 5%; align-items:flex-start; } nav { gap:12px; flex-wrap:wrap; justify-content:flex-end; } nav a { font-size:10px; } .hero { min-height:620px; } section { padding:70px 5%; } .grid,.team { grid-template-columns:1fr; } .creations-grid { grid-template-columns:1fr; } .creation { min-height:340px; } footer { gap:20px; } }
+    @media (max-width:800px) { header { height:auto; min-height:80px; padding:18px 5%; align-items:flex-start; } nav { gap:12px; flex-wrap:wrap; justify-content:flex-end; } nav a { font-size:10px; } .hero { min-height:620px; } section { padding:70px 5%; } .grid,.team { grid-template-columns:1fr; } .creations-grid { grid-template-columns:1fr; } .creation img { height:320px; } footer { gap:20px; } }
   </style>
 </head>
 <body>
@@ -71,8 +71,10 @@
     <section id="creations">
       <h2>Nos créations</h2>
       <div class="creations-grid">
-        <article class="creation"><h3>Espaces inspirés</h3></article>
-        <article class="creation"><h3>Objets & matières</h3></article>
+        <figure class="creation"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1200&q=85" alt="Aménagement d'un jardin verdoyant"><figcaption>Jardin contemporain</figcaption></figure>
+        <figure class="creation"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85" alt="Espace extérieur aménagé avec soin"><figcaption>Terrasse végétalisée</figcaption></figure>
+        <figure class="creation"><img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=85" alt="Jardin paysager avec plantes et chemin"><figcaption>Cour intérieure</figcaption></figure>
+        <figure class="creation"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Espace de vie ouvert sur un jardin"><figcaption>Espaces ouverts sur la nature</figcaption></figure>
       </div>
     </section>
 
