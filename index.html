@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jibou — Paysages & Créations</title>
+  <meta name="description" content="Paysages, créations et équipe Jibou.">
+  <style>
+    :root { --ink:#17332a; --cream:#f4efe5; --sage:#91a68d; --gold:#c89f65; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Georgia, 'Times New Roman', serif; color:var(--ink); background:var(--cream); }
+    header { height:90px; display:flex; align-items:center; justify-content:space-between; padding:0 7%; background:rgba(244,239,229,.96); position:sticky; top:0; z-index:10; border-bottom:1px solid rgba(23,51,42,.1); }
+    .brand { font-size:30px; letter-spacing:5px; text-decoration:none; color:var(--ink); }
+    nav { display:flex; gap:28px; }
+    nav a { color:var(--ink); text-decoration:none; text-transform:uppercase; font-family:Arial,sans-serif; font-size:12px; letter-spacing:2px; }
+    nav a:hover { color:var(--gold); }
+    .hero { min-height:calc(100vh - 90px); display:grid; align-content:center; padding:8%; background:linear-gradient(90deg, rgba(244,239,229,.95) 0%, rgba(244,239,229,.6) 48%, transparent 70%), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85') center/cover; }
+    .hero h1 { max-width:650px; margin:0 0 20px; font-size:clamp(58px,8vw,110px); line-height:.92; font-weight:400; }
+    .hero p { max-width:480px; font-size:20px; line-height:1.6; }
+    .button { display:inline-block; margin-top:15px; padding:15px 24px; background:var(--ink); color:white; text-decoration:none; text-transform:uppercase; font-family:Arial,sans-serif; font-size:12px; letter-spacing:2px; }
+    section { padding:100px 7%; }
+    h2 { margin:0 0 45px; font-size:clamp(42px,6vw,72px); font-weight:400; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .card { margin:0; }
+    .card img { width:100%; height:360px; object-fit:cover; display:block; }
+    .card figcaption { padding:18px 0; font-size:18px; }
+    #creations { background:#dfe6d8; }
+    .creations-grid { display:grid; grid-template-columns:1.4fr 1fr; gap:24px; }
+    .creation { min-height:420px; padding:35px; display:flex; align-items:flex-end; color:white; background-size:cover; background-position:center; }
+    .creation:first-child { background-image:linear-gradient(transparent,rgba(20,40,32,.75)),url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85'); }
+    .creation:last-child { background-image:linear-gradient(transparent,rgba(20,40,32,.75)),url('https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=900&q=85'); }
+    #equipe { background:var(--ink); color:var(--cream); }
+    .team { display:grid; grid-template-columns:repeat(3,1fr); gap:35px; }
+    .person img { width:100%; aspect-ratio:4/5; object-fit:cover; filter:saturate(.75); }
+    .person h3 { margin:18px 0 5px; font-size:24px; font-weight:400; }
+    .person p { margin:0; color:#cbd5c6; }
+    #contact { text-align:center; }
+    #contact p { max-width:620px; margin:0 auto 25px; font-size:20px; line-height:1.6; }
+    footer { padding:30px 7%; display:flex; justify-content:space-between; border-top:1px solid rgba(23,51,42,.12); font-family:Arial,sans-serif; font-size:12px; }
+    @media (max-width:800px) { header { height:auto; min-height:80px; padding:18px 5%; align-items:flex-start; } nav { gap:12px; flex-wrap:wrap; justify-content:flex-end; } nav a { font-size:10px; } .hero { min-height:620px; } section { padding:70px 5%; } .grid,.team { grid-template-columns:1fr; } .creations-grid { grid-template-columns:1fr; } .creation { min-height:340px; } footer { gap:20px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#accueil">JIBOU</a>
+    <nav aria-label="Navigation principale">
+      <a href="#paysages">Paysages</a>
+      <a href="#creations">Nos créations</a>
+      <a href="#equipe">L’équipe</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <h1>La beauté du vivant.</h1>
+      <p>Une vision sensible des paysages, des matières naturelles et des lieux qui nous inspirent.</p>
+      <div><a class="button" href="#paysages">Découvrir</a></div>
+    </section>
+
+    <section id="paysages">
+      <h2>Paysages</h2>
+      <div class="grid">
+        <figure class="card"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=85" alt="Paysage désertique"><figcaption>Horizons sauvages</figcaption></figure>
+        <figure class="card"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Lac entouré de montagnes"><figcaption>Reflets & montagnes</figcaption></figure>
+        <figure class="card"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85" alt="Forêt verdoyante"><figcaption>Silence des forêts</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="creations">
+      <h2>Nos créations</h2>
+      <div class="creations-grid">
+        <article class="creation"><h3>Espaces inspirés</h3></article>
+        <article class="creation"><h3>Objets & matières</h3></article>
+      </div>
+    </section>
+
+    <section id="equipe">
+      <h2>L’équipe</h2>
+      <div class="team">
+        <article class="person"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=85" alt="Portrait d'un membre de l'équipe"><h3>Élise Martin</h3><p>Direction artistique</p></article>
+        <article class="person"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85" alt="Portrait d'un membre de l'équipe"><h3>Thomas Leroy</h3><p>Paysagiste</p></article>
+        <article class="person"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=85" alt="Portrait d'un membre de l'équipe"><h3>Sarah Benali</h3><p>Créatrice</p></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Vous avez un projet, une idée ou simplement envie d’échanger ? Parlons-en.</p>
+      <a class="button" href="mailto:contact@jibou.fr">Nous écrire</a>
+    </section>
+  </main>
+
+  <footer><span>© 2026 Jibou</span><span>Paysages · Créations · Rencontre</span></footer>
+</body>
+</html>
